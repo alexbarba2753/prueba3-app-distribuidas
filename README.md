@@ -1,10 +1,6 @@
-<div align="center">
-
 # Prueba 3 - Aplicaciones Distribuidas
 
 **Evidencias mediante capturas de pantalla de los siguientes aspectos:**
-
----
 
 ### **Funcionamiento simultáneo de los cuatro contenedores**
 
